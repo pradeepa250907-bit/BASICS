@@ -1,6 +1,6 @@
-🐍 Python Fundamentals with Student Performance Analysis
+## 🐍 Python Fundamentals with Student Performance Analysis
 
-📌 Project Overview
+## 📌 Project Overview
 
 Welcome to my **Python and Data Science Fundamentals** project!
 
@@ -8,7 +8,7 @@ This project is part of my journey into Python programming and Data Science. It 
 
 The application uses basic Python programming techniques to organize student marks, perform calculations, identify performance statistics, and generate a student report.
 
-🎯 Objectives
+## 🎯 Objectives
 
 - Understand the fundamentals of Python programming.
 - Explore Python data types and data structures.
