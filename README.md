@@ -1,8 +1,6 @@
-# 🐍 Python Fundamentals with Student Performance Analysis
+🐍 Python Fundamentals with Student Performance Analysis
 
-\<p align="center">   \<img src="[https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge&logo=python&logoColor=white](https://img.shields.io/badge/Python-3.x-blue?style=for-the-badge\&logo=python\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Level-Beginner-success?style=for-the-badge](https://img.shields.io/badge/Level-Beginner-success?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Module-01-purple?style=for-the-badge](https://img.shields.io/badge/Module-01-purple?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/Domain-Python%20%26%20Data%20Science-orange?style=for-the-badge](https://img.shields.io/badge/Domain-Python%20%26%20Data%20Science-orange?style=for-the-badge)" /> \</p>
-
-## 📌 Project Overview
+📌 Project Overview
 
 Welcome to my **Python and Data Science Fundamentals** project!
 
@@ -10,7 +8,7 @@ This project is part of my journey into Python programming and Data Science. It 
 
 The application uses basic Python programming techniques to organize student marks, perform calculations, identify performance statistics, and generate a student report.
 
-## 🎯 Objectives
+🎯 Objectives
 
 - Understand the fundamentals of Python programming.
 - Explore Python data types and data structures.
@@ -20,7 +18,7 @@ The application uses basic Python programming techniques to organize student mar
 - Apply programming concepts to a real-world mini-project.
 - Build a strong foundation for Artificial Intelligence and Data Science.
 
-## 🧠 Concepts Covered
+🧠 Concepts Covered
 
 | Concept                | Description                        |
 | ---------------------- | ---------------------------------- |
@@ -33,7 +31,7 @@ The application uses basic Python programming techniques to organize student mar
 | File Handling          | Reading and writing files          |
 | Basic Data Analysis    | Calculating performance statistics |
 
-## 🚀 Mini Project: Student Performance Analysis
+🚀 Mini Project: Student Performance Analysis
 
 A simple Python application that analyzes student marks and generates useful academic performance statistics.
 
